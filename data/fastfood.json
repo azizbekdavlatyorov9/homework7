@@ -1,0 +1,26 @@
+[
+    {
+        "id": "33133c86-c23f-47b5-ae24-2ea60934c15e",
+        "title": "burger",
+        "price": "500",
+        "description": "good"
+    },
+    {
+        "id": "d1c8e5b9-7a0c-4f1b-9e3c-2a0e5f8c9b6a",
+        "title": "pizza",
+        "price": "800",
+        "description": "delicious"
+    },
+    {
+        "id": "a2f9e7d4-5b6c-4e8a-9f1d-3c4e5f7a8b9c",
+        "title": "potato",
+        "price": "300",
+        "description": "crispy"
+    },
+    {
+        "id": "97538e8e-f9d8-43e2-8d27-e738e0c06039",
+        "title": "fries",
+        "price": "300",
+        "description": "crisps"
+    }
+]

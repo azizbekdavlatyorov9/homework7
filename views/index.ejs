@@ -59,13 +59,13 @@
   <div id="carouselExample" class="carousel slide">
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <img src="images/3.jpg" class="d-block w-100" alt="..." height="600" />
+        <img src="images/fast food 1.webp" class="d-block w-100" alt="..." height="600" />
       </div>
       <div class="carousel-item">
-        <img src="images/2.jpg" class="d-block w-100" alt="..." height="600" />
+        <img src="images/fast food 2.jpg" class="d-block w-100" alt="..." height="600" />
       </div>
       <div class="carousel-item">
-        <img src="images/1.jpg" class="d-block w-100" alt="..." height="600f" />
+        <img src="images/fast food 3.jpg" class="d-block w-100" alt="..." height="600" />
       </div>
     </div>
     <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
@@ -84,7 +84,7 @@
     <!-- add product -->
     <!-- Button trigger modal -->
     <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
-      Add product
+      Add Fastfood
     </button>
 
     <!-- Modal -->
@@ -92,18 +92,18 @@
       <div class="modal-dialog">
         <div class="modal-content">
           <div class="modal-header">
-            <h1 class="modal-title fs-5" id="exampleModalLabel">Add product</h1>
+            <h1 class="modal-title fs-5" id="exampleModalLabel">Add FastFood</h1>
             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
           <div class="modal-body">
 
             <!-- form -->
-            <form method="post" action="/add_product">
+            <form method="post" action="/add_fastfood">
               <div class="mb-3">
-                <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                <input type="text" class="form-control mb-3" id="exampleInputEmail1" aria-describedby="emailHelp"
                   placeholder="title..." name="title">
 
-                <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                <input type="text" class="form-control mb-3" id="exampleInputEmail1" aria-describedby="emailHelp"
                   placeholder="price..." name="price">
 
                 <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
@@ -120,9 +120,9 @@
       </div>
     </div>
     <!-- add product -->
-    <h1 class="mt-5 mb-3">Product lists</h1>
+    <h1 class="mt-5 mb-3">Fastfoods lists</h1>
     <div class="box d-flex flex-wrap gap-3 justify-content-between">
-      <% products.forEach(element=> { %>
+      <% fastfood.forEach(element=> { %>
         <div class="card" style="width: 18rem">
           <img src="https://picsum.photos/200/200" class="card-img-top" alt="..." />
           <div class="card-body">
@@ -135,7 +135,7 @@
             <p class="card-text">
               <%= element.price %>
             </p>
-            <a href="/get_one_product/<%= element.id %>" class="btn btn-primary">View details</a>
+            <a href="/get_one_fastfood/<%= element.id %>" class="btn btn-primary">View details</a>
           </div>
         </div>
         <% }) %>
